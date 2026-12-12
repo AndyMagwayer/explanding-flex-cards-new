@@ -1,3 +1,20 @@
+# Expanding Flex Cards in Astro
+
+An Astro page with a row of image cards, labelled panels and a distinct active state.
+
+Start the Astro server to preview the layout. The page references externally hosted background images, so missing images can be a separate issue from the card CSS.
+
+```sh
+npm install
+npm run dev
+```
+
+Use `npm run build` for a build and `npm run preview` to inspect it.
+
+**Project files:** [src/pages/index.astro](./src/pages/index.astro) · [package.json](./package.json)
+
+## Previous project notes
+
 
 
 
