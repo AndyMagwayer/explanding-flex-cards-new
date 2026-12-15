@@ -1,3 +1,9 @@
+## Test the option-count assumption
+
+The Astro page contains styles for `.options` and several numbered `.option` selectors. If you add or remove an option, inspect those selectors and run `npm run build` before checking the layout in the production preview.
+
+**Source to inspect:** [`src/pages/index.astro`](src/pages/index.astro), [`package.json`](package.json).
+
 
 
 
