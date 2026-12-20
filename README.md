@@ -57,3 +57,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Change the opening card without reordering the options
+
+In [src/pages/index.astro](src/pages/index.astro), the first option begins with the `active` class. To choose a different initial photo in a reuse, move that class to the desired option rather than reordering all the markup. Check the page after a fresh reload to distinguish its initial state from interaction state.
