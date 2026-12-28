@@ -57,3 +57,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Verify the card activation dependency
+
+The five options in [index.astro](src/pages/index.astro) rely on a click handler in [Layout.astro](src/layouts/Layout.astro) that invokes `$` to select elements and move the `active` class. Neither the layout head nor [package.json](package.json) declares jQuery; the installed runtime is Astro. If clicking leaves the initial panel unchanged, inspect the console for an undefined `$` before changing transitions. A future implementation can use native DOM event listeners to update the active class. Test the built preview by clicking each visible panel and verifying exactly one active option. This is a source-level finding, not a runtime test.
