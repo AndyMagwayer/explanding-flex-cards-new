@@ -57,3 +57,10 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+
+## Check selection when resizing to a narrow viewport
+
+The SCSS loop in [src/pages/index.astro](src/pages/index.astro) hides trailing option panels at successively narrower breakpoints (718px, 638px, 558px, 478px), while the layout's click handler changes the `active` class but has no resize reconciliation. If the fifth option was selected before narrowing, it can be hidden while other visible options remain inactive. After resolving the existing click-handler dependency, test selecting the last visible option and narrowing the viewport; consider selecting a visible fallback only when the active option is hidden.
+
+Source-level review; browser behavior not tested.
