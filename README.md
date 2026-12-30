@@ -57,3 +57,9 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Make option selection keyboard-operable
+
+The options in [src/pages/index.astro](src/pages/index.astro) are plain `div` elements; the [layout](src/layouts/Layout.astro) listens for a click only. Even after the existing event-handler dependency is supplied, these do not become keyboard controls. For a reusable component, use accessible button controls with an exposed selected state, preserving the card captions as labels. Verify Tab, Enter and Space select a visible option and keep the chosen state announced.
+
+Source-level review; browser behavior not tested.
