@@ -57,3 +57,9 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Separate layout-wide styles from page-scoped styles
+
+[src/pages/index.astro](src/pages/index.astro) places its SCSS beneath a top-level `body` selector, while the actual body element is emitted by [src/layouts/Layout.astro](src/layouts/Layout.astro). The page style is scoped by Astro unless explicitly global. Inspect the generated CSS selectors and body in the built preview if the card row loses its theme or flex alignment; move shared body styling into the layout or mark the intended global selector explicitly. This check is independent of the click handler's existing dependency.
+
+Source-level review; browser behavior not tested.
