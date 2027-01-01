@@ -57,3 +57,9 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Keep the option symbols independent of caption visibility
+
+The page's option icons in [src/pages/index.astro](src/pages/index.astro) use empty `i` elements with Font Awesome classes; neither [Layout.astro](src/layouts/Layout.astro) nor the package manifest declares the corresponding icon stylesheet. If the round white badges are blank, diagnose the missing icon dependency independently of the active-card handler and caption opacity. Retain the existing photo-source credit when substituting authorized artwork.
+
+Source-level review; browser behavior not tested.
