@@ -57,3 +57,7 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Make network-image fallback independent of CSS variable fallback
+
+In [src/pages/index.astro](src/pages/index.astro), `background: var(--optionBackground, var(--defaultBackground, #E6E9ED))` chooses a color only if the relevant variable is absent. Because each existing card defines `--optionBackground` as a URL, a failed remote request does not automatically select the fallback color. In a reuse, set an explicit background color underneath the image and test each panel with remote image requests blocked. This isolates missing assets from the card-selection logic. Source-level review; browser behavior not tested.
